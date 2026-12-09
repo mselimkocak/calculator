@@ -3,7 +3,7 @@ from io import StringIO
 
 import pandas as pd
 
-PAX_CSV_PATH = "docs/PAXCostAnalysis.csv"
+PAX_CSV_PATH = "docs/CostAnalysis.csv"
 NOT_FOUND_ARTICLES_PATH = "docs/not_found_articles.txt"
 github_store = None
 not_found_github_store = None

@@ -7,7 +7,7 @@ import requests
 
 
 class GitHubCSV:
-    def __init__(self, token, repository, branch, path="docs/PAXCostAnalysis.csv"):
+    def __init__(self, token, repository, branch, path="docs/CostAnalysis.csv"):
         if not all((token, repository, branch)):
             raise ValueError("Set GITHUB_TOKEN, GITHUB_REPOSITORY and GITHUB_BRANCH together.")
         self.branch = branch
