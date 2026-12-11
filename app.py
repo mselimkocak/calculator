@@ -107,11 +107,13 @@ item_column, category_column = st.columns(2)
 
 with item_column.expander("Add an Item", expanded=False):
 
+    category = st.selectbox("Category:", pax_db.category_list)
+    price_1 = PAXDatabase.get_category_price(category)
+
     with st.form("add_item_form"):
-        category = st.selectbox("Category:", pax_db.category_list)
         description = st.text_input("Description:")
         code = st.text_input("Code:")
-        price_1 = st.text_input("Price:")
+        st.text_input("Price:", value=str(price_1), disabled=True)
         save_item = st.form_submit_button("Save Item")
 
     if save_item:
