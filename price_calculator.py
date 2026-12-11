@@ -5,13 +5,19 @@ class PriceCalculator:
 
     @staticmethod
     def calculate_prices(results):
-        total_price = 0
+        ec_price_1 = 0
+        ec_price_2 = 0
 
         for index, row in results.iterrows():
             article_no = row['Article No']
             quantity = row['Quantity']
-            article_price = PAXDatabase.get_price_by_article_no(article_no)
-            article_price = article_price * quantity
-            total_price = total_price + article_price
 
-        return total_price
+            article_price_1, article_price_2 = PAXDatabase.get_price_by_article_no(article_no)
+
+            article_price_1 = article_price_1 * quantity
+            article_price_2 = article_price_2 * quantity
+
+            ec_price_1 = ec_price_1 + article_price_1
+            ec_price_2 = ec_price_2 + article_price_2
+
+        return ec_price_1, ec_price_2

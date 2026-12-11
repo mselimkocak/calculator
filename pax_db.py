@@ -96,20 +96,22 @@ class PAXDatabase:
             article_no = article_no.replace(".", "")
 
         if article_no in pax_df['Code'].values:
-            price = pax_df.loc[pax_df['Code'] == article_no, 'Price'].values[0]
-            return price
+            price_1 = pax_df.loc[pax_df['Code'] == article_no, 'Price'].values[0]
+            price_2 = pax_df.loc[pax_df['Code'] == article_no, 'Price2'].values[0]
+            return price_1, price_2
         else:
 
             # Try finding article no in mapped_pairs DataFrame
             if article_no in mapped_pairs['id'].values:
                 replaced_by_id = mapped_pairs.loc[mapped_pairs['id'] == article_no, 'replacedBy'].values[0]
                 if replaced_by_id in pax_df['Code'].values:
-                    price = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Price'].values[0]
-                    return price
+                    price_1 = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Price'].values[0]
+                    price_2 = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Price2'].values[0]
+                    return price_1, price_2
 
             # If the article number is still not found
             PAXDatabase.add_article_no_to_not_found(article_no)
-            return 0.0
+            return 0.0, 0.0
 
     @staticmethod
     def add_article_no_to_not_found(article_no):

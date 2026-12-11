@@ -30,12 +30,13 @@ class Scraper:
         items = data.get('itemList', {}).get('item', [])
         item_quantities = [(item['itemNo'], item['quantity']) for item in items]
 
-        df = pd.DataFrame(columns=["Category", "Description", "Article No", "Quantity"])
+        df = pd.DataFrame(columns=["Category", "Description", "Article No", "Quantity", "Price_1", "Price_2"])
 
         # Write the results
         for item_no, quantity in item_quantities:
             category = PAXDatabase.get_category_by_article_no(article_no=item_no)
             description = PAXDatabase.get_description_by_article_no(article_no=item_no)
-            df.loc[len(df)] = {'Category': category, 'Description': description, 'Article No': item_no, 'Quantity': quantity}
+            price_1, price_2 = PAXDatabase.get_price_by_article_no(article_no=item_no)
+            df.loc[len(df)] = {'Category': category, 'Description': description, 'Article No': item_no, 'Quantity': quantity, 'Price_1': price_1, 'Price_2': price_2}
 
         return df

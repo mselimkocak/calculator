@@ -81,10 +81,11 @@ if st.button("Enter"):
             st.write(f"Item Codes and Quantities in PAX Design with code: {pax_code}")
             results.index = range(1, len(results) + 1)
             st.dataframe(results)
-            price = price_calculator.calculate_prices(results)
-            price = round(price)
-            st.write(f"THE COST:  {price} €")
-            #st.write(f"THE COST:  {price} €  (incl. VAT)")
+            price_1, price_2 = price_calculator.calculate_prices(results)
+            price_1 = round(price_1)
+            price_2 = round(price_2)
+
+            st.write(f"COST:  {price_1} € COST 2:  {price_2} €")
 
         except RuntimeError as e:
             st.error(str(e))
@@ -110,12 +111,12 @@ with item_column.expander("Add an Item", expanded=False):
         category = st.selectbox("Category:", pax_db.category_list)
         description = st.text_input("Description:")
         code = st.text_input("Code:")
-        price = st.text_input("Price:")
+        price_1 = st.text_input("Price:")
         save_item = st.form_submit_button("Save Item")
 
     if save_item:
         try:
-            result = PAXDatabase.add_new_item(category, description, code, price)
+            result = PAXDatabase.add_new_item(category, description, code, price_1)
 
             if result == "Success":
                 st.success("Item saved to GitHub." if pax_db.github_store else "Item saved locally.")
