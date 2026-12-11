@@ -11,7 +11,7 @@ from pax_db import PAXDatabase
 # whitespace for streamlit update !!!
 
 st.set_page_config(
-    page_title="PAX Price Calculator",
+    page_title="Price Calculator",
     page_icon="docs/logo.png",
     layout="wide"
 )
@@ -30,7 +30,7 @@ st.markdown(
 )
 
 # Title of the app
-st.title("PAX Price Calculator")
+st.title("Price Calculator")
 
 # Secrets stay on the server; environment variables are also supported.
 try:
