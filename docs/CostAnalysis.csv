@@ -29,22 +29,22 @@ Korpus_Short_58,PAX Korpus Kleiderschrank weiß 75x58x201 cm,80458231,40.0,20.25
 Korpus_Short_35,PAX Korpus Kleiderschrank weiß 100x35x201 cm,30458196,40.0,20.25
 Korpus_Short_35,PAX Korpus Kleiderschrank weiß 50x35x201 cm,20458210,40.0,20.25
 Korpus_Short_35,PAX Korpus Kleiderschrank weiß 75x35x201 cm,30458224,40.0,20.25
-Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden dunkelgrau 53x58x236 cm,20515121,40.0,59.40
-Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden Eicheneff wlas 53x58x236 cm,80346960,40.0,59.40
-Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden weiß 53x58x236 cm,30346934,40.0,59.40
-Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden graubeige 53x58x236 cm,10515112,40.0,59.40
-Korpus_Eckelement_Long_35,PAX Eckanbauelement/4 Böden weiß 53x35x236 cm,80346941,40.0,59.40
-Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden dunkelgrau 53x58x201 cm,60515119,40.0,59.40
-Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden Eicheneff wlas 53x58x201 cm,20346958,40.0,59.40
-Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden graubeige 53x58x201 cm,50515110,40.0,59.40
-Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden weiß 53x58x201 cm,70346932,40.0,59.40
-Korpus_Eckelement_Short_35,PAX Eckanbauelement/4 Böden weiß 53x35x201 cm,40346938,40.0,59.40
-Endteil_Long,PAX Anbauelement Endteil Eichenachbildung 20x58x236 cm,70603851,25.0,40.50
-Endteil_Long,PAX Anbauelement Endteil weiß 20x58x236 cm,10603854,25.0,40.50
+Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden dunkelgrau 53x58x236 cm,20515121,40.0,59.4
+Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden Eicheneff wlas 53x58x236 cm,80346960,40.0,59.4
+Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden weiß 53x58x236 cm,30346934,40.0,59.4
+Korpus_Eckelement_Long_58,PAX Eckanbauelement/4 Böden graubeige 53x58x236 cm,10515112,40.0,59.4
+Korpus_Eckelement_Long_35,PAX Eckanbauelement/4 Böden weiß 53x35x236 cm,80346941,40.0,59.4
+Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden dunkelgrau 53x58x201 cm,60515119,40.0,59.4
+Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden Eicheneff wlas 53x58x201 cm,20346958,40.0,59.4
+Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden graubeige 53x58x201 cm,50515110,40.0,59.4
+Korpus_Eckelement_Short_58,PAX Eckanbauelement/4 Böden weiß 53x58x201 cm,70346932,40.0,59.4
+Korpus_Eckelement_Short_35,PAX Eckanbauelement/4 Böden weiß 53x35x201 cm,40346938,40.0,59.4
+Endteil_Long,PAX Anbauelement Endteil Eichenachbildung 20x58x236 cm,70603851,25.0,40.5
+Endteil_Long,PAX Anbauelement Endteil weiß 20x58x236 cm,10603854,25.0,40.5
 Endteil_Short,PAX Anbauelement Endteil Eichenachbildung 20x58x201 cm,20603844,25.0,31.05
 Endteil_Short,PAX Anbauelement Endteil weiß 20x58x201 cm,50603847,25.0,31.05
-Mittelteil_Long,PAX Anbauelement Mittelteil Eichenachbildung 35x35x236 cm,30603829,25.0,40.50
-Mittelteil_Long,PAX Anbauelement Mittelteil weiß 35x35x236 cm,10603825,25.0,40.50
+Mittelteil_Long,PAX Anbauelement Mittelteil Eichenachbildung 35x35x236 cm,30603829,25.0,40.5
+Mittelteil_Long,PAX Anbauelement Mittelteil weiß 35x35x236 cm,10603825,25.0,40.5
 Mittelteil_Short,PAX Anbauelement Mittelteil Eichenachbildung 35x35x201 cm,50603828,25.0,31.05
 Mittelteil_Short,PAX Anbauelement Mittelteil weiß 35x35x201 cm,90603826,25.0,31.05
 Lighting_External,YTBERG Schrankbeleuchtung weiß/dimmbar,00516819,8.0,6.75
@@ -86,81 +86,81 @@ Wide_Shelf,KOMPLEMENT Glaseinlegeboden graubeige 50x58 cm,00509116,3.0,4.05
 Wide_Shelf,KOMPLEMENT Glaseinlegeboden weiß 100x58 cm,70257638,3.0,4.05
 Wide_Shelf,KOMPLEMENT Glaseinlegeboden weiß 75x58 cm,80257647,3.0,4.05
 Wide_Shelf,KOMPLEMENT Glaseinlegeboden weiß 50x58 cm,00257646,3.0,4.05
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 100x58 cm,70246386,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 100x35 cm,20433984,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 75x58 cm,30246374,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 75x35 cm,90433990,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 50x58 cm,20246360,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 50x35 cm,50433987,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden dunkelgrau 100x58 cm,80509184,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden dunkelgrau 75x58 cm,50509190,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden dunkelgrau 50x58 cm,10509187,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden Eicheneff wlas 100x58 cm,30246388,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden Eicheneff wlas 75x58 cm,80246376,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden Eicheneff wlas 50x58 cm,00246356,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden graubeige 100x58 cm,40509096,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden graubeige 50x58 cm,80509099,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden graubeige 75x58 cm,00509102,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 100x58 cm,00446534,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 100x35 cm,60446545,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 75x58 cm,70446540,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 75x35 cm,20446552,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 50x58 cm,30446537,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 50x35 cm,80446549,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar dunkelgrau 100x58 cm,10509173,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar dunkelgrau 75x58 cm,40509181,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar dunkelgrau 50x58 cm,20509177,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar Eicheneff wlas 100x58 cm,70446502,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar Eicheneff wlas 75x58 cm,40446508,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar Eicheneff wlas 50x58 cm,00446505,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar graubeige 100x58 cm,60509062,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar graubeige 75x58 cm,30509068,3.0,10.80
-Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar graubeige 50x58 cm,90509065,3.0,10.80
-Schublade,KOMPLEMENT Schublade weiß 100x58 cm,90246352,10.0,14.85
-Schublade,KOMPLEMENT Schublade weiß 100x35 cm,70246758,10.0,14.85
-Schublade,KOMPLEMENT Schublade weiß 75x58 cm,10246332,10.0,14.85
-Schublade,KOMPLEMENT Schublade weiß 75x35 cm,70246744,10.0,14.85
-Schublade,KOMPLEMENT Schublade weiß 50x58 cm,10246308,10.0,14.85
-Schublade,KOMPLEMENT Schublade weiß 50x35 cm,30246722,10.0,14.85
-Schublade,KOMPLEMENT Schublade dunkelgrau 100x58 cm,90509193,10.0,14.85
-Schublade,KOMPLEMENT Schublade dunkelgrau 75x58 cm,60509199,10.0,14.85
-Schublade,KOMPLEMENT Schublade dunkelgrau 50x58 cm,20509196,10.0,14.85
-Schublade,KOMPLEMENT Schublade Eicheneff wlas 100x58 cm,70246348,10.0,14.85
-Schublade,KOMPLEMENT Schublade Eicheneff wlas 75x58 cm,90246328,10.0,14.85
-Schublade,KOMPLEMENT Schublade Eicheneff wlas 50x58 cm,50246306,10.0,14.85
-Schublade,KOMPLEMENT Schublade graubeige 100x58 cm,50509072,10.0,14.85
-Schublade,KOMPLEMENT Schublade graubeige 50x58 cm,60509076,10.0,14.85
-Schublade,KOMPLEMENT Schublade graubeige 75x58 cm,00509079,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront weiß 100x58 cm,20246708,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront weiß 75x58 cm,10246695,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront weiß 50x58 cm,70246683,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront Eicheneff wlas 100x58 cm,00246714,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront Eicheneff wlas 75x58 cm,50246702,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront Eicheneff wlas 50x58 cm,10246681,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront dunkelgrau 100x58 cm,80509202,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront dunkelgrau 75x58 cm,50509208,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront dunkelgrau 50x58 cm,10509205,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront graubeige 100x58 cm,20509083,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront graubeige 50x58 cm,50509086,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfront graubeige 75x58 cm,90509089,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 100x58 cm,50446598,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 100x35 cm,40446589,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 75x58 cm,10446604,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 75x35 cm,10446595,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 50x58 cm,70446601,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 50x35 cm,80446592,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen dunkelgrau 100x58 cm,80509513,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen dunkelgrau 75x58 cm,50509519,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Frontrahmen dunkelgrau 50x58 cm,10509516,9.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 100x58 cm,90447020,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 100x35 cm,80447011,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 75x58 cm,60447026,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 75x35 cm,50447017,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 50x58 cm,30447023,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 50x35 cm,20447014,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen dunkelgrau 100x58 cm,50509656,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen dunkelgrau 75x58 cm,90509664,10.0,14.85
-Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen dunkelgrau 50x58 cm,90509659,10.0,14.85
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 100x58 cm,70246386,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 100x35 cm,20433984,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 75x58 cm,30246374,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 75x35 cm,90433990,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 50x58 cm,20246360,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden weiß 50x35 cm,50433987,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden dunkelgrau 100x58 cm,80509184,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden dunkelgrau 75x58 cm,50509190,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden dunkelgrau 50x58 cm,10509187,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden Eicheneff wlas 100x58 cm,30246388,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden Eicheneff wlas 75x58 cm,80246376,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden Eicheneff wlas 50x58 cm,00246356,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden graubeige 100x58 cm,40509096,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden graubeige 50x58 cm,80509099,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Ausziehboden graubeige 75x58 cm,00509102,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 100x58 cm,00446534,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 100x35 cm,60446545,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 75x58 cm,70446540,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 75x35 cm,20446552,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 50x58 cm,30446537,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar weiß 50x35 cm,80446549,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar dunkelgrau 100x58 cm,10509173,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar dunkelgrau 75x58 cm,40509181,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar dunkelgrau 50x58 cm,20509177,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar Eicheneff wlas 100x58 cm,70446502,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar Eicheneff wlas 75x58 cm,40446508,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar Eicheneff wlas 50x58 cm,00446505,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar graubeige 100x58 cm,60509062,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar graubeige 75x58 cm,30509068,3.0,10.8
+Accessory_Trouser_Drawer,KOMPLEMENT Hosenaufhängung ausziehbar graubeige 50x58 cm,90509065,3.0,10.8
+Schublade,KOMPLEMENT Schublade weiß 100x58 cm,90246352,6.0,14.85
+Schublade,KOMPLEMENT Schublade weiß 100x35 cm,70246758,6.0,14.85
+Schublade,KOMPLEMENT Schublade weiß 75x58 cm,10246332,6.0,14.85
+Schublade,KOMPLEMENT Schublade weiß 75x35 cm,70246744,6.0,14.85
+Schublade,KOMPLEMENT Schublade weiß 50x58 cm,10246308,6.0,14.85
+Schublade,KOMPLEMENT Schublade weiß 50x35 cm,30246722,6.0,14.85
+Schublade,KOMPLEMENT Schublade dunkelgrau 100x58 cm,90509193,6.0,14.85
+Schublade,KOMPLEMENT Schublade dunkelgrau 75x58 cm,60509199,6.0,14.85
+Schublade,KOMPLEMENT Schublade dunkelgrau 50x58 cm,20509196,6.0,14.85
+Schublade,KOMPLEMENT Schublade Eicheneff wlas 100x58 cm,70246348,6.0,14.85
+Schublade,KOMPLEMENT Schublade Eicheneff wlas 75x58 cm,90246328,6.0,14.85
+Schublade,KOMPLEMENT Schublade Eicheneff wlas 50x58 cm,50246306,6.0,14.85
+Schublade,KOMPLEMENT Schublade graubeige 100x58 cm,50509072,6.0,14.85
+Schublade,KOMPLEMENT Schublade graubeige 50x58 cm,60509076,6.0,14.85
+Schublade,KOMPLEMENT Schublade graubeige 75x58 cm,00509079,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront weiß 100x58 cm,20246708,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront weiß 75x58 cm,10246695,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront weiß 50x58 cm,70246683,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront Eicheneff wlas 100x58 cm,00246714,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront Eicheneff wlas 75x58 cm,50246702,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront Eicheneff wlas 50x58 cm,10246681,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront dunkelgrau 100x58 cm,80509202,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront dunkelgrau 75x58 cm,50509208,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront dunkelgrau 50x58 cm,10509205,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront graubeige 100x58 cm,20509083,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront graubeige 50x58 cm,50509086,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfront graubeige 75x58 cm,90509089,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 100x58 cm,50446598,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 100x35 cm,40446589,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 75x58 cm,10446604,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 75x35 cm,10446595,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 50x58 cm,70446601,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen weiß 50x35 cm,80446592,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen dunkelgrau 100x58 cm,80509513,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen dunkelgrau 75x58 cm,50509519,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Frontrahmen dunkelgrau 50x58 cm,10509516,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 100x58 cm,90447020,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 100x35 cm,80447011,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 75x58 cm,60447026,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 75x35 cm,50447017,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 50x58 cm,30447023,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen weiß 50x35 cm,20447014,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen dunkelgrau 100x58 cm,50509656,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen dunkelgrau 75x58 cm,90509664,6.0,14.85
+Schublade,KOMPLEMENT Schublade mit Glasfrontrahmen dunkelgrau 50x58 cm,90509659,6.0,14.85
 Netzdrahtkorb,KOMPLEMENT Netzdrahtkorb weiß 100x58 cm,00257298,3.0,1.35
 Netzdrahtkorb,KOMPLEMENT Netzdrahtkorb weiß 100x35 cm,90257294,3.0,1.35
 Netzdrahtkorb,KOMPLEMENT Netzdrahtkorb weiß 75x58 cm,20257315,3.0,1.35
@@ -182,9 +182,9 @@ Standard_Kleiderstange,KOMPLEMENT Kleiderstange weiß 50 cm,90256893,2.0,4.05
 Standard_Kleiderstange,KOMPLEMENT Kleiderstange dunkelgrau 100 cm,80256940,2.0,4.05
 Standard_Kleiderstange,KOMPLEMENT Kleiderstange dunkelgrau 75 cm,00256944,2.0,4.05
 Standard_Kleiderstange,KOMPLEMENT Kleiderstange dunkelgrau 50 cm,40256942,2.0,4.05
-Rahmen_Kleiderstange,KOMPLEMENT Kleiderstange weiß 100x35 cm,10446449,3.0,5.40
-Rahmen_Kleiderstange,KOMPLEMENT Kleiderstange weiß 75x35 cm,80446455,3.0,5.40
-Rahmen_Kleiderstange,KOMPLEMENT Kleiderstange weiß 50x35 cm,50446452,3.0,5.40
+Rahmen_Kleiderstange,KOMPLEMENT Kleiderstange weiß 100x35 cm,10446449,3.0,5.4
+Rahmen_Kleiderstange,KOMPLEMENT Kleiderstange weiß 75x35 cm,80446455,3.0,5.4
+Rahmen_Kleiderstange,KOMPLEMENT Kleiderstange weiß 50x35 cm,50446452,3.0,5.4
 L/T_element,KOMPLEMENT Trenner L dunkelgrau 75-100x58 cm,00509215,7.0,17.55
 L/T_element,KOMPLEMENT Trenner L Eicheneff wlas 75-100x58 cm,20246402,7.0,17.55
 L/T_element,KOMPLEMENT Trenner L graubeige 75-100x58 cm,10509106,7.0,17.55
@@ -193,16 +193,16 @@ L/T_element,KOMPLEMENT Trenner T dunkelgrau 100x58 cm,40509218,7.0,17.55
 L/T_element,KOMPLEMENT Trenner T Eicheneff wlas 100x58 cm,60246419,7.0,17.55
 L/T_element,KOMPLEMENT Trenner T graubeige 100x58 cm,30509110,7.0,17.55
 L/T_element,KOMPLEMENT Trenner T weiß 100x58 cm,00246417,7.0,17.55
-Scharnier_3_Stück,KOMPLEMENT Scharnier sanft schließend 3 Stück,00214505,0.0,8.10
-Scharnier_4_Stück,KOMPLEMENT Scharnier sanft schließend 4 Stück,30214504,0.0,10.80
-Scharnier_6_Stück,KOMPLEMENT Scharnier sanft schli Eckelement 6 Stück,10368489,0.0,16.20
-Scharnier_8_Stück,KOMPLEMENT Scharnier sanft schli Eckelement 8 Stück,50368492,0.0,21.60
-Auszugschienen,KOMPLEMENT Auszugschienen für Körbe weiß 58 cm,30263245,0.0,5.40
-Auszugschienen,KOMPLEMENT Auszugschienen für Körbe weiß 35 cm,60263244,0.0,5.40
-Auszugschienen,KOMPLEMENT Auszugschienen für Körbe dunkelgrau 58 cm,10263232,0.0,5.40
-Hakenleiste,KOMPLEMENT Hakenleiste ausziehbar weiß 58 cm,80262489,3.0,10.80
-Hakenleiste,KOMPLEMENT Hakenleiste ausziehbar weiß 35 cm,30256909,3.0,10.80
-Hakenleiste,KOMPLEMENT Hakenleiste ausziehbar dunkelgrau 58 cm,20262487,3.0,10.80
+Scharnier_3_Stück,KOMPLEMENT Scharnier sanft schließend 3 Stück,00214505,0.0,8.1
+Scharnier_4_Stück,KOMPLEMENT Scharnier sanft schließend 4 Stück,30214504,0.0,10.8
+Scharnier_6_Stück,KOMPLEMENT Scharnier sanft schli Eckelement 6 Stück,10368489,0.0,16.2
+Scharnier_8_Stück,KOMPLEMENT Scharnier sanft schli Eckelement 8 Stück,50368492,0.0,21.6
+Auszugschienen,KOMPLEMENT Auszugschienen für Körbe weiß 58 cm,30263245,0.0,5.4
+Auszugschienen,KOMPLEMENT Auszugschienen für Körbe weiß 35 cm,60263244,0.0,5.4
+Auszugschienen,KOMPLEMENT Auszugschienen für Körbe dunkelgrau 58 cm,10263232,0.0,5.4
+Hakenleiste,KOMPLEMENT Hakenleiste ausziehbar weiß 58 cm,80262489,3.0,10.8
+Hakenleiste,KOMPLEMENT Hakenleiste ausziehbar weiß 35 cm,30256909,3.0,10.8
+Hakenleiste,KOMPLEMENT Hakenleiste ausziehbar dunkelgrau 58 cm,20262487,3.0,10.8
 Metal_Shoe_Pull-Out,KOMPLEMENT Schuhregal ausziehbar weiß 100x58 cm,00257463,10.0,17.55
 Metal_Shoe_Pull-Out,KOMPLEMENT Schuhregal ausziehbar weiß 75x58 cm,30257466,10.0,17.55
 Metal_Shoe_Pull-Out,KOMPLEMENT Schuhregal ausziehbar weiß 50x58 cm,80257464,10.0,17.55
@@ -215,45 +215,45 @@ Metal_Shoe_Shelf,KOMPLEMENT Schuhregal weiß 50x35 cm,60257257,3.0,6.75
 Metal_Shoe_Shelf,KOMPLEMENT Schuhregal dunkelgrau 100x35 cm,90257251,3.0,6.75
 Metal_Shoe_Shelf,KOMPLEMENT Schuhregal dunkelgrau 75x35 cm,20257259,3.0,6.75
 Metal_Shoe_Shelf,KOMPLEMENT Schuhregal dunkelgrau 50x35 cm,00257255,3.0,6.75
-Abdeckkappe,KOMPLEMENT Abdeckkappe graubeige 100 Stück,70567933,0.0,10.80
-Abdeckkappe,KOMPLEMENT Abdeckkappe dunkelgrau 100 Stück,50567934,0.0,10.80
-Abdeckkappe,VARIERA Abdeckkappe weiß 100 Stück,00226315,0.0,8.10
-Abdeckkappe,VARIERA Abdeckkappe schwarz 100 Stück,80226316,0.0,8.10
+Abdeckkappe,KOMPLEMENT Abdeckkappe graubeige 100 Stück,70567933,0.0,10.8
+Abdeckkappe,KOMPLEMENT Abdeckkappe dunkelgrau 100 Stück,50567934,0.0,10.8
+Abdeckkappe,VARIERA Abdeckkappe weiß 100 Stück,00226315,0.0,8.1
+Abdeckkappe,VARIERA Abdeckkappe schwarz 100 Stück,80226316,0.0,8.1
 Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 100x35 cm,10446557,0.0,1.35
 Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 75x35 cm,90446563,0.0,1.35
 Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 50x35 cm,50446560,0.0,1.35
-Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 100x58 cm,19332066,0.0,2.70
-Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 75x58 cm,89332063,0.0,2.70
-Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 50x58 cm,49332060,0.0,2.70
+Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 100x58 cm,19332066,0.0,2.7
+Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 75x58 cm,89332063,0.0,2.7
+Organizer,KOMPLEMENT Schuheinsatz für Ausziehboden hellgrau 50x58 cm,49332060,0.0,2.7
 Organizer,KOMPLEMENT Schmuckeinsatz hellgrau 25x53x5 cm,30404028,0.0,1.35
-Organizer,KOMPLEMENT Einsatz für Ausziehboden hellgrau 50x58 cm,69277840,0.0,2.70
+Organizer,KOMPLEMENT Einsatz für Ausziehboden hellgrau 50x58 cm,69277840,0.0,2.7
 Organizer,KOMPLEMENT Einsatz für Ausziehboden hellgrau 75x58 cm,69277816,0.0,4.05
-Organizer,KOMPLEMENT Einsatz für Ausziehboden hellgrau 100x58 cm,09277843,0.0,5.40
+Organizer,KOMPLEMENT Einsatz für Ausziehboden hellgrau 100x58 cm,09277843,0.0,5.4
 Organizer,KOMPLEMENT Einsatz für Ausziehboden hellgrau 100x58 cm,69277835,0.0,4.05
 Organizer,KOMPLEMENT Einsatz 4 Fächer hellgrau 25x53x5 cm,50404032,0.0,1.35
 Organizer,KOMPLEMENT Einsatz 4 Fächer hellgrau 15x53x5 cm,70404026,0.0,1.35
 Organizer,KOMPLEMENT Einsatz mit Fach hellgrau 40x53x5 cm,50404027,0.0,1.35
-Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 100x58 cm,70466793,0.0,10.80
-Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 100x35 cm,10467559,0.0,10.80
-Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 75x58 cm,80466797,0.0,10.80
-Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 75x35 cm,80467565,0.0,10.80
-Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 50x58 cm,20466795,0.0,10.80
+Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 100x58 cm,70466793,0.0,10.8
+Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 100x35 cm,10467559,0.0,10.8
+Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 75x58 cm,80466797,0.0,10.8
+Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 75x35 cm,80467565,0.0,10.8
+Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 50x58 cm,20466795,0.0,10.8
 Organizer,KOMPLEMENT Trennsteg für Ausziehboden hellgrau 50x35 cm,50467562,0.0,1.35
-Organizer,SKUBB Fach weiß 31x34x33 cm,00186395,0.0,2.70
-Organizer,SKUBB Fach weiß 31x55x33 cm,60290370,0.0,2.70
+Organizer,SKUBB Fach weiß 31x34x33 cm,00186395,0.0,2.7
+Organizer,SKUBB Fach weiß 31x55x33 cm,60290370,0.0,2.7
 Organizer,SKUBB Tasche weiß 90x53x19 cm,20591049,0.0,6.75
 Organizer,SKUBB Tasche weiß 65x53x19 cm,10591059,0.0,6.75
 Organizer,SKUBB Tasche weiß 43x53x19 cm,60591047,0.0,6.75
 Organizer,SKUBB Tasche dunkelgrau 90x53x19 cm,50591062,0.0,6.75
 Organizer,SKUBB Tasche dunkelgrau 65x53x19 cm,70591056,0.0,6.75
 Organizer,SKUBB Tasche dunkelgrau 43x53x19 cm,60591052,0.0,6.75
-Organizer,KOMPLEMENT Box 8er-Set hellgrau 90x54 cm,79260844,0.0,5.40
+Organizer,KOMPLEMENT Box 8er-Set hellgrau 90x54 cm,79260844,0.0,5.4
 Organizer,KOMPLEMENT Box 6er-Set hellgrau 65x54 cm,39260841,0.0,4.05
-Organizer,KOMPLEMENT Box 4er-Set hellgrau 40x54 cm,99260838,0.0,2.70
+Organizer,KOMPLEMENT Box 4er-Set hellgrau 40x54 cm,99260838,0.0,2.7
 Organizer,KOMPLEMENT Box hellgrau 25x27x12 cm,40405777,0.0,1.35
 Organizer,KOMPLEMENT Box hellgrau 15x27x12 cm,10404053,0.0,1.35
-Organizer,SKUBB Schuhbox dunkelgrau 22x34x16 cm,80400004,0.0,2.70
-Organizer,SKUBB Schuhbox weiß 22x34x16 cm,90186391,0.0,2.70
+Organizer,SKUBB Schuhbox dunkelgrau 22x34x16 cm,80400004,0.0,2.7
+Organizer,SKUBB Schuhbox weiß 22x34x16 cm,90186391,0.0,2.7
 Organizer,HEMMAFIXARE Aufbewahrungstasche Stoff gestreift/weiß/grau 44x51x19 cm,20503910,0.0,4.05
 Organizer,HEMMAFIXARE Aufbewahrungstasche Stoff gestreift/weiß/grau 69x51x19 cm,70503917,0.0,4.05
 Organizer,HEMMAFIXARE Aufbewahrungstasche Stoff gestreift/weiß/grau 34x51x28 cm,90503916,0.0,4.05
@@ -360,42 +360,42 @@ Standardtür,TYSSEDAL Tür grau 50x229 cm,80449114,12.0,1.35
 Standardtür,TYSSEDAL Tür grau 50x195 cm,10458550,12.0,1.35
 Standardtür,TYSSEDAL Tür Spiegeltür weiß 50x229 cm,00449113,12.0,1.35
 Standardtür,TYSSEDAL Tür Spiegeltür weiß 50x195 cm,00452247,12.0,1.35
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar weiß 150x201 cm,10521537,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar weiß 150x236 cm,90521538,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Hochglanz weiß 150x201 cm,60521549,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Hochglanz weiß 150x236 cm,00521552,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar graubeige 150x201 cm,20510958,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar graubeige 150x236 cm,80510960,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Eicheneff wlas 150x201 cm,70521558,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Eicheneff wlas 150x236 cm,30521560,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar dunkelgrau 150x201 cm,90510950,30.0,27.00
-Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar dunkelgrau 150x236 cm,50510952,30.0,27.00
-Schiebetürpaar (1-teilig),GRIMO Schiebetürpaar weiß 150x201 cm,20521527,30.0,27.00
-Schiebetürpaar (1-teilig),GRIMO Schiebetürpaar weiß 150x236 cm,80521529,30.0,27.00
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar weiß 200x201 cm,70521539,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar weiß 200x236 cm,30521541,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Hochglanz weiß 200x201 cm,60521554,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Hochglanz weiß 200x236 cm,90521557,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar graubeige 200x201 cm,40510962,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar graubeige 200x236 cm,00510964,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Eicheneff wlas 200x201 cm,70521563,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Eicheneff wlas 200x236 cm,20521565,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar dunkelgrau 200x201 cm,10510954,40.0,37.80
-Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar dunkelgrau 200x236 cm,60510956,40.0,37.80
-Schiebetürpaar (mehrteilig),GRIMO Schiebetürpaar weiß 200x201 cm,20521532,40.0,37.80
-Schiebetürpaar (mehrteilig),GRIMO Schiebetürpaar weiß 200x236 cm,80521534,40.0,37.80
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 150x236 cm,20458187,40.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 150x201 cm,90458184,40.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 200x201 cm,60458190,50.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 200x236 cm,00458193,50.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 150x236 cm,00458188,40.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 150x201 cm,60458185,40.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 200x201 cm,40458191,50.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 200x236 cm,80458194,50.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 150x236 cm,40458186,40.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 150x201 cm,10458183,40.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 200x201 cm,80458189,50.0,40.50
-Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 200x236 cm,20458192,50.0,40.50
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar weiß 150x201 cm,10521537,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar weiß 150x236 cm,90521538,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Hochglanz weiß 150x201 cm,60521549,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Hochglanz weiß 150x236 cm,00521552,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar graubeige 150x201 cm,20510958,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar graubeige 150x236 cm,80510960,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Eicheneff wlas 150x201 cm,70521558,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar Eicheneff wlas 150x236 cm,30521560,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar dunkelgrau 150x201 cm,90510950,30.0,27.0
+Schiebetürpaar (1-teilig),HASVIK Schiebetürpaar dunkelgrau 150x236 cm,50510952,30.0,27.0
+Schiebetürpaar (1-teilig),GRIMO Schiebetürpaar weiß 150x201 cm,20521527,30.0,27.0
+Schiebetürpaar (1-teilig),GRIMO Schiebetürpaar weiß 150x236 cm,80521529,30.0,27.0
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar weiß 200x201 cm,70521539,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar weiß 200x236 cm,30521541,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Hochglanz weiß 200x201 cm,60521554,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Hochglanz weiß 200x236 cm,90521557,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar graubeige 200x201 cm,40510962,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar graubeige 200x236 cm,00510964,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Eicheneff wlas 200x201 cm,70521563,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar Eicheneff wlas 200x236 cm,20521565,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar dunkelgrau 200x201 cm,10510954,40.0,37.8
+Schiebetürpaar (mehrteilig),HASVIK Schiebetürpaar dunkelgrau 200x236 cm,60510956,40.0,37.8
+Schiebetürpaar (mehrteilig),GRIMO Schiebetürpaar weiß 200x201 cm,20521532,40.0,37.8
+Schiebetürpaar (mehrteilig),GRIMO Schiebetürpaar weiß 200x236 cm,80521534,40.0,37.8
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 150x236 cm,20458187,40.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 150x201 cm,90458184,40.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 200x201 cm,60458190,50.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene schwarz 200x236 cm,00458193,50.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 150x236 cm,00458188,40.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 150x201 cm,60458185,40.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 200x201 cm,40458191,50.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene weiß 200x236 cm,80458194,50.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 150x236 cm,40458186,40.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 150x201 cm,10458183,40.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 200x201 cm,80458189,50.0,40.5
+Schiebetürrahmen,PAX Rahmen f Schiebetürpaar mit Schiene Aluminium 200x236 cm,20458192,50.0,40.5
 Schiebetür (4 Paneele),AULI 4 Paneele f Schiebetürrahmen Spiegelglas 75x236 cm,70587747,0.0,4.05
 Schiebetür (4 Paneele),AULI 4 Paneele f Schiebetürrahmen Spiegelglas 75x201 cm,10587745,0.0,4.05
 Schiebetür (4 Paneele),AULI 4 Paneele f Schiebetürrahmen Spiegelglas 100x201 cm,00587741,0.0,4.05
@@ -436,94 +436,94 @@ Schiebetür (4 Paneele),LUNDBRÄSMA 4 Paneele f Schiebetürrahmen kariertes Glas
 Schiebetür (4 Paneele),LUNDBRÄSMA 4 Paneele f Schiebetürrahmen kariertes Glas 75x201 cm,60629234,0.0,4.05
 Schiebetür (4 Paneele),LUNDBRÄSMA 4 Paneele f Schiebetürrahmen kariertes Glas 100x201 cm,10629236,0.0,4.05
 Schiebetür (4 Paneele),LUNDBRÄSMA 4 Paneele f Schiebetürrahmen kariertes Glas 100x236 cm,90629237,0.0,4.05
-Knopf,VINNÄSET Knopf 37 mm,50434294,0.0,10.80
-Knopf,BAGGANÄS Knopf tiefgrün 21 mm,90588005,0.0,10.80
-Knopf,BAGGANÄS Knopf schwarz 20 mm,10338416,0.0,10.80
-Knopf,BAGGANÄS Knopf schwarz 21 mm,90338417,0.0,10.80
-Knopf,BAGGANÄS Knopf gold 20 mm,80338408,0.0,10.80
-Knopf,BAGGANÄS Knopf gold 21 mm,00338412,0.0,10.80
-Knopf,BAGGANÄS Knopf Edelstahl 13 mm,30338420,0.0,10.80
-Knopf,BAGGANÄS Knopf Edelstahl 20 mm,10338421,0.0,10.80
-Knopf,BAGGANÄS Knopf Edelstahl 21 mm,90338422,0.0,10.80
-Knopf,BAGGANÄS Knopf beige 21 mm,70588006,0.0,10.80
-Knopf,BAGGANÄS Knopf braunbeige 21 mm,20588004,0.0,10.80
-Knopf,HACKAS Knopf weiß 15 mm,60408685,0.0,10.80
-Knopf,HACKAS Knopf anthrazit 15 mm,60408685,0.0,10.80
-Knopf,KALERUM Knopf stahlfarben 30 mm,40542859,0.0,10.80
-Knopf,ENERYDA Knopf messingfarben 27 mm,40347508,0.0,10.80
-Knopf,ENERYDA Knopf messingfarben 20 mm,20347509,0.0,10.80
-Knopf,ENERYDA Knopf messingfarben 35 mm,60347507,0.0,10.80
-Knopf,ENERYDA Knopf schwarz 27 mm,80347506,0.0,10.80
-Knopf,ENERYDA Knopf schwarz 20 mm,30347504,0.0,10.80
-Knopf,ENERYDA Knopf schwarz 35 mm,00347505,0.0,10.80
-Knopf,ENERYDA Knopf verchromt 27 mm,00347510,0.0,10.80
-Knopf,ENERYDA Knopf verchromt 20 mm,50347503,0.0,10.80
-Knopf,ENERYDA Knopf verchromt 35 mm,80347511,0.0,10.80
-Knopf,ENERYDA Knopf messingfarben 27 mm,50610862,0.0,10.80
-Knopf,ENERYDA Knopf messingfarben 20 mm,90610860,0.0,10.80
-Knopf,ENERYDA Knopf messingfarben 35 mm,80610865,0.0,10.80
-Knopf,NYDALA Knopf schwarz 16 mm,90625588,0.0,10.80
-Knopf,NYDALA Knopf bronzefarben 16 mm,10641484,0.0,10.80
-Knopf,NYDALA Knopf weiß 16 mm,40624157,0.0,10.80
-Knopf,STALLKVAST Knopf messingfarben 14 mm,00597735,0.0,10.80
-Knopf,HAMPHULT Knopf Eiche 22 mm,00614240,0.0,10.80
-Knopf,TÄRNESTAD Knopf Eiche 17 mm,20542860,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 40 mm,60323592,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 120 mm,70323600,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 320 mm,50323597,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 520 mm,40323593,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 720 mm,70323596,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 1880 mm,30323598,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff stahlfarben 2220 mm,10323599,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 40 mm,20334314,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 120 mm,50334303,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 320 mm,60334312,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 520 mm,50334317,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 720 mm,10334319,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 1880 mm,00334305,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff weiß 2220 mm,20334309,0.0,10.80
+Knopf,VINNÄSET Knopf 37 mm,50434294,0.0,10.8
+Knopf,BAGGANÄS Knopf tiefgrün 21 mm,90588005,0.0,10.8
+Knopf,BAGGANÄS Knopf schwarz 20 mm,10338416,0.0,10.8
+Knopf,BAGGANÄS Knopf schwarz 21 mm,90338417,0.0,10.8
+Knopf,BAGGANÄS Knopf gold 20 mm,80338408,0.0,10.8
+Knopf,BAGGANÄS Knopf gold 21 mm,00338412,0.0,10.8
+Knopf,BAGGANÄS Knopf Edelstahl 13 mm,30338420,0.0,10.8
+Knopf,BAGGANÄS Knopf Edelstahl 20 mm,10338421,0.0,10.8
+Knopf,BAGGANÄS Knopf Edelstahl 21 mm,90338422,0.0,10.8
+Knopf,BAGGANÄS Knopf beige 21 mm,70588006,0.0,10.8
+Knopf,BAGGANÄS Knopf braunbeige 21 mm,20588004,0.0,10.8
+Knopf,HACKAS Knopf weiß 15 mm,60408685,0.0,10.8
+Knopf,HACKAS Knopf anthrazit 15 mm,60408685,0.0,10.8
+Knopf,KALERUM Knopf stahlfarben 30 mm,40542859,0.0,10.8
+Knopf,ENERYDA Knopf messingfarben 27 mm,40347508,0.0,10.8
+Knopf,ENERYDA Knopf messingfarben 20 mm,20347509,0.0,10.8
+Knopf,ENERYDA Knopf messingfarben 35 mm,60347507,0.0,10.8
+Knopf,ENERYDA Knopf schwarz 27 mm,80347506,0.0,10.8
+Knopf,ENERYDA Knopf schwarz 20 mm,30347504,0.0,10.8
+Knopf,ENERYDA Knopf schwarz 35 mm,00347505,0.0,10.8
+Knopf,ENERYDA Knopf verchromt 27 mm,00347510,0.0,10.8
+Knopf,ENERYDA Knopf verchromt 20 mm,50347503,0.0,10.8
+Knopf,ENERYDA Knopf verchromt 35 mm,80347511,0.0,10.8
+Knopf,ENERYDA Knopf messingfarben 27 mm,50610862,0.0,10.8
+Knopf,ENERYDA Knopf messingfarben 20 mm,90610860,0.0,10.8
+Knopf,ENERYDA Knopf messingfarben 35 mm,80610865,0.0,10.8
+Knopf,NYDALA Knopf schwarz 16 mm,90625588,0.0,10.8
+Knopf,NYDALA Knopf bronzefarben 16 mm,10641484,0.0,10.8
+Knopf,NYDALA Knopf weiß 16 mm,40624157,0.0,10.8
+Knopf,STALLKVAST Knopf messingfarben 14 mm,00597735,0.0,10.8
+Knopf,HAMPHULT Knopf Eiche 22 mm,00614240,0.0,10.8
+Knopf,TÄRNESTAD Knopf Eiche 17 mm,20542860,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 40 mm,60323592,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 120 mm,70323600,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 320 mm,50323597,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 520 mm,40323593,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 720 mm,70323596,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 1880 mm,30323598,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff stahlfarben 2220 mm,10323599,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 40 mm,20334314,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 120 mm,50334303,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 320 mm,60334312,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 520 mm,50334317,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 720 mm,10334319,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 1880 mm,00334305,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff weiß 2220 mm,20334309,0.0,10.8
 Griff (mit Schrauben),BILLSBRO Griff anthrazit 40 mm,80576183,0.0,6.75
-Griff (mit Schrauben),BILLSBRO Griff anthrazit 120 mm,20576181,0.0,13.50
-Griff (mit Schrauben),BILLSBRO Griff anthrazit 320 mm,00576182,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff anthrazit 520 mm,60576184,0.0,10.80
-Griff (mit Schrauben),BILLSBRO Griff anthrazit 720 mm,30576185,0.0,10.80
-Griff,BAGGANÄS Griff tiefgrün 143 mm,40588003,0.0,10.80
-Griff,BAGGANÄS Griff schwarz 143 mm,80338413,0.0,10.80
-Griff,BAGGANÄS Griff schwarz 335 mm,60338414,0.0,10.80
-Griff,BAGGANÄS Griff gold 143 mm,00338407,0.0,10.80
-Griff,BAGGANÄS Griff gold 335 mm,20338411,0.0,10.80
-Griff,BAGGANÄS Griff Edelstahl 143 mm,70338418,0.0,10.80
-Griff,BAGGANÄS Griff Edelstahl 335 mm,50338419,0.0,10.80
-Griff,BAGGANÄS Griff beige 143 mm,80588001,0.0,10.80
-Griff,BORGHAMN Griff 170 mm,20316046,0.0,10.80
-Griff,BORGHAMN Griff 40 mm,00316047,0.0,10.80
-Griff,BORGHAMN Griff 426 mm,40318978,0.0,10.80
-Griff,OSTERNAS Griff Ledergriff 65 mm,20348896,0.0,10.80
-Griff,OSTERNAS Griff Ledergriff 153 mm,40348895,0.0,10.80
-Griff,KALERUM Griff stahlfarben 138 mm,60553644,0.0,10.80
-Griff,KALERUM Griff stahlfarben 266 mm,30553650,0.0,10.80
-Griff,KALERUM Griff stahlfarben 394 mm,40553659,0.0,10.80
-Griff,KALLRÖR Griff Edelstahl 213 mm,50357002,0.0,10.80
-Griff,KALLRÖR Griff Edelstahl 405 mm,10357004,0.0,10.80
-Griff,KALLRÖR Griff Edelstahl 597 mm,30357003,0.0,10.80
+Griff (mit Schrauben),BILLSBRO Griff anthrazit 120 mm,20576181,0.0,13.5
+Griff (mit Schrauben),BILLSBRO Griff anthrazit 320 mm,00576182,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff anthrazit 520 mm,60576184,0.0,10.8
+Griff (mit Schrauben),BILLSBRO Griff anthrazit 720 mm,30576185,0.0,10.8
+Griff,BAGGANÄS Griff tiefgrün 143 mm,40588003,0.0,10.8
+Griff,BAGGANÄS Griff schwarz 143 mm,80338413,0.0,10.8
+Griff,BAGGANÄS Griff schwarz 335 mm,60338414,0.0,10.8
+Griff,BAGGANÄS Griff gold 143 mm,00338407,0.0,10.8
+Griff,BAGGANÄS Griff gold 335 mm,20338411,0.0,10.8
+Griff,BAGGANÄS Griff Edelstahl 143 mm,70338418,0.0,10.8
+Griff,BAGGANÄS Griff Edelstahl 335 mm,50338419,0.0,10.8
+Griff,BAGGANÄS Griff beige 143 mm,80588001,0.0,10.8
+Griff,BORGHAMN Griff 170 mm,20316046,0.0,10.8
+Griff,BORGHAMN Griff 40 mm,00316047,0.0,10.8
+Griff,BORGHAMN Griff 426 mm,40318978,0.0,10.8
+Griff,OSTERNAS Griff Ledergriff 65 mm,20348896,0.0,10.8
+Griff,OSTERNAS Griff Ledergriff 153 mm,40348895,0.0,10.8
+Griff,KALERUM Griff stahlfarben 138 mm,60553644,0.0,10.8
+Griff,KALERUM Griff stahlfarben 266 mm,30553650,0.0,10.8
+Griff,KALERUM Griff stahlfarben 394 mm,40553659,0.0,10.8
+Griff,KALLRÖR Griff Edelstahl 213 mm,50357002,0.0,10.8
+Griff,KALLRÖR Griff Edelstahl 405 mm,10357004,0.0,10.8
+Griff,KALLRÖR Griff Edelstahl 597 mm,30357003,0.0,10.8
 Griff,BAGGANÄS Griff braunbeige 143 mm,00588000,0.0,0.0
-Griff,HACKÅS Griff weiß 100 mm,30408682,0.0,10.80
-Griff,HACKÅS Griff weiß 300 mm,10408683,0.0,10.80
-Griff,HACKÅS Griff anthrazit 100 mm,30342479,0.0,10.80
-Griff,HACKÅS Griff anthrazit 300 mm,50342478,0.0,10.80
+Griff,HACKÅS Griff weiß 100 mm,30408682,0.0,10.8
+Griff,HACKÅS Griff weiß 300 mm,10408683,0.0,10.8
+Griff,HACKÅS Griff anthrazit 100 mm,30342479,0.0,10.8
+Griff,HACKÅS Griff anthrazit 300 mm,50342478,0.0,10.8
 Griff,NYDALA Griff schwarz 154 mm,30625586,0.0,6.75
 Griff,NYDALA Griff schwarz 346 mm,10625587,0.0,6.75
 Griff,NYDALA Griff bronzefarben 154 mm,80641485,0.0,6.75
 Griff,NYDALA Griff bronzefarben 346 mm,30641483,0.0,6.75
 Griff,NYDALA Griff weiß 154 mm,80624155,0.0,6.75
-Griff,KLINGSTORP Griff elfenbeinweiß/verchromt 141 mm,90553685,0.0,10.80
-Griff,KLINGSTORP Griff schwarz/verchromt 141 mm,40565285,0.0,10.80
-Griff,GUBBARP Griff weiß 116 mm,00336432,0.0,10.80
-Griff,HAMPHULT Griff Eiche 146 mm,40614243,0.0,8.10
-Griff,SKRUVSHULT Griff anthrazit 152 mm,50505955,0.0,10.80
+Griff,KLINGSTORP Griff elfenbeinweiß/verchromt 141 mm,90553685,0.0,10.8
+Griff,KLINGSTORP Griff schwarz/verchromt 141 mm,40565285,0.0,10.8
+Griff,GUBBARP Griff weiß 116 mm,00336432,0.0,10.8
+Griff,HAMPHULT Griff Eiche 146 mm,40614243,0.0,8.1
+Griff,SKRUVSHULT Griff anthrazit 152 mm,50505955,0.0,10.8
 Griff,STJARNHOV Griff verchromt 126 mm,60609622,0.0,6.75
-Langer Griff,KALLRÖR Griff Edelstahl 1650 mm,50404664,0.0,10.80
-Langer Griff,KALLRÖR Griff Edelstahl 2100 mm,20404665,0.0,10.80
+Langer Griff,KALLRÖR Griff Edelstahl 1650 mm,50404664,0.0,10.8
+Langer Griff,KALLRÖR Griff Edelstahl 2100 mm,20404665,0.0,10.8
 Drucköffner,KOMPLEMENT Drucköffner,00630037,5.0,4.05
 Fernbedienung,BILRESA Fernbedienung weiß smart/Dualschalter,10604165,0.0,4.05
 Treiber,TRÅDFRI Treiber für kabellose Steuerung smart grau 30 W,60342656,0.0,20.25
