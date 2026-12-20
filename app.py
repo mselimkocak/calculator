@@ -6,9 +6,19 @@ from scraper import Scraper
 from price_calculator import PriceCalculator
 from pax_db import PAXDatabase
 
+ORGANIZATION_TIME_KORPUS = 1.5
+ORGANIZATION_TIME_OTHERS = 20
+KORPUS_CONNECTION_TIME = 2.5
+KORPUS_FITTING_TIME = 3.5
 
-# import email_handler 
-# whitespace for streamlit update !!!
+MASTER_W_C = 60
+MASTER_W_R = 100
+ANFAHRTSPAUSCHALE = 30
+INSTALLER_W_C = 16
+INSTALLER_W_R = 32
+
+MASTER_TO_INSTALLER = 1.1
+INSTALLER_TO_MAX = 1.2
 
 st.set_page_config(
     page_title="Price Calculator",
@@ -81,11 +91,44 @@ if st.button("Enter"):
             st.write(f"Item Codes and Quantities in PAX Design with code: {pax_code}")
             results.index = range(1, len(results) + 1)
             st.dataframe(results)
-            price_1, price_2 = price_calculator.calculate_prices(results)
-            price_1 = round(price_1)
+            time, price_2, korpus_count, article_count = price_calculator.calculate_prices(results)
+            time = round(time)
             price_2 = round(price_2)
 
-            st.write(f"COST:  {price_1} € COST 2:  {price_2} €")
+            st.write(f"Time without korpus calc: {time}")
+
+            # Take organization time into account
+            #organization_time = ((article_count - korpus_count) * 0.1) + (korpus_count * 1.5) + 20
+            organization_time = (korpus_count * ORGANIZATION_TIME_KORPUS) + ORGANIZATION_TIME_OTHERS
+            st.write(f"Article start time: {organization_time} minutes, article count: {article_count}")
+            organization_time = organization_time/60
+
+            # Take korpus connection time into account
+            time = time + ((korpus_count - 1) * KORPUS_CONNECTION_TIME)
+
+            # Take korpus fitting time into account
+            time = time + (korpus_count * KORPUS_FITTING_TIME)
+
+            st.write(f"Korpus count: {korpus_count}")
+            st.write(f"COST:  {time} min COST 2:  {price_2} €")
+
+            master_hour = round(time / 60, 2)
+            st.write(f"Time to install for master: {master_hour + organization_time} hour")
+            master_wage_c = round((master_hour + organization_time) * MASTER_W_C, 2)
+            master_wage_r = round((master_hour + organization_time) * MASTER_W_R + ANFAHRTSPAUSCHALE, 2)
+            st.write(f"Master wage c: {master_wage_c}, Master wage r: {master_wage_r}")
+
+            # Installer time calculation
+            installer_ideal_hour = round(master_hour * MASTER_TO_INSTALLER + organization_time, 2)
+            st.write(f"Ideal time to install for installer: {installer_ideal_hour} hour")
+
+            installer_max_hour = round(installer_ideal_hour * INSTALLER_TO_MAX, 2)
+            st.write(f"Maximum time to install for installer: {installer_max_hour} hour")
+
+            installer_wage_c = round(installer_max_hour * INSTALLER_W_C, 2)
+            installer_wage_r = round(installer_max_hour * INSTALLER_W_R, 2)
+            st.write(f"Installer wage c: {installer_wage_c}, Installer wage r: {installer_wage_r}")
+
 
         except RuntimeError as e:
             st.error(str(e))
@@ -103,22 +146,65 @@ st.write('')
 st.write('')
 
 
+def display_category_value(values):
+    if values.dropna().empty:
+        return "Not set"
+    if values.nunique(dropna=False) > 1:
+        return "Varies by item"
+    return str(values.iloc[0])
+
+
 item_column, category_column = st.columns(2)
+
+# Apply changes before rendering the read-only defaults in Add an Item.
+with category_column.expander("Update Category Time and Price", expanded=False):
+    category_to_update = st.selectbox("Category:", pax_db.category_list, key="category_to_update")
+    current_values = st.empty()
+    with st.form(f"update_category_{category_to_update}", clear_on_submit=True):
+        st.caption("Changes apply to every item in this category. Leave a field blank to keep its values.")
+        new_time = st.text_input("New Time (minutes):")
+        new_price = st.text_input("New Price:")
+        save_category = st.form_submit_button("Update Category")
+
+    if save_category:
+        try:
+            result = PAXDatabase.update_category(
+                category_to_update, time=new_time.strip() or None, price=new_price.strip() or None
+            )
+            if result == "Success":
+                destination = "GitHub" if pax_db.github_store else "the local CSV"
+                st.success(f"Updated {category_to_update} in {destination}.")
+            else:
+                st.error(result)
+        except Exception as e:
+            st.error(f"Category not updated: {e}")
+
+    selected_items = pax_db.pax_df.loc[pax_db.pax_df["Category"] == category_to_update]
+    with current_values.container():
+        st.write(f"Current Time (minutes): {display_category_value(selected_items['Time'])}")
+        st.write(f"Current Price: {display_category_value(selected_items['Price'])}")
 
 with item_column.expander("Add an Item", expanded=False):
 
     category = st.selectbox("Category:", pax_db.category_list)
-    price_1 = PAXDatabase.get_category_price(category)
+    category_items = pax_db.pax_df.loc[pax_db.pax_df["Category"] == category]
+    category_times = category_items["Time"].dropna()
+    category_prices = category_items["Price"].dropna()
+    default_time = float(category_times.iloc[0]) if not category_times.empty else 0.0
+    category_price = float(category_prices.iloc[0]) if not category_prices.empty else 0.0
 
     with st.form("add_item_form"):
         description = st.text_input("Description:")
         code = st.text_input("Code:")
-        st.text_input("Price:", value=str(price_1), disabled=True)
+        st.text_input("Time (minutes):", value=str(default_time), disabled=True)
+        st.text_input("Price:", value=str(category_price), disabled=True)
         save_item = st.form_submit_button("Save Item")
 
     if save_item:
         try:
-            result = PAXDatabase.add_new_item(category, description, code, price_1)
+            result = PAXDatabase.add_new_item(
+                category, description, code, time=default_time, price=category_price
+            )
 
             if result == "Success":
                 st.success("Item saved to GitHub." if pax_db.github_store else "Item saved locally.")
@@ -143,27 +229,3 @@ with item_column.expander("Delete an Item", expanded=False):
                 st.error(result)
         except Exception as e:
             st.error(f"Item not deleted: {e}")
-
-with category_column.expander("Update Category Price", expanded=False):
-
-    category_to_update = st.selectbox("Category:", pax_db.category_list, key="category_to_update")
-    old_price = PAXDatabase.get_category_price(category_to_update)
-    old_price_display = st.empty()
-    old_price_display.write(f"Old Price: {old_price}")
-
-    new_price = st.text_input("New Price:")
-    update_price = st.button("Update Price")
-
-    if update_price:
-        try:
-            result = PAXDatabase.update_price(category_to_update, new_price)
-
-            if result == "Success":
-                old_price_display.write(f"Current Price: {new_price}")
-                destination = "GitHub" if pax_db.github_store else "the local CSV"
-                st.success(f"Category {category_to_update} prices updated to {new_price} in {destination}.")
-            else:
-                st.error(result)
-
-        except Exception as e:
-            st.error(f"Prices not updated: {e}")

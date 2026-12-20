@@ -13,8 +13,11 @@ def _read_items():
     content, sha = github_store.read() if github_store is not None else (None, None)
     items = pd.read_csv(
         StringIO(content) if content is not None else PAX_CSV_PATH,
-        dtype={"Category": str, "Description": str, "Size": str, "Code": str, "Price": float},
+        dtype={"Category": str, "Description": str, "Size": str, "Code": str, "Time": float, "Price": float},
     )
+    # Older CSVs stored minutes in Price and the monetary amount in Price2.
+    if "Time" not in items and {"Price", "Price2"}.issubset(items.columns):
+        items = items.rename(columns={"Price": "Time", "Price2": "Price"})
     if sha is not None:
         items.attrs["github_sha"] = sha
     return items
@@ -35,6 +38,22 @@ def refresh_items():
     items = _read_items()
     pax_df = items
     category_list = items["Category"].dropna().unique().tolist()
+
+
+def _validate_number(column, value):
+    try:
+        number = float(value)
+    except (TypeError, ValueError) as error:
+        raise ValueError(f"{column} must be a valid number.") from error
+    if not math.isfinite(number) or number < 0:
+        raise ValueError(f"{column} must be a finite, non-negative number.")
+    return number
+
+
+def _category_value(category, column):
+    items = _read_items()
+    values = items.loc[items["Category"] == category, column].dropna()
+    return float(values.iloc[0]) if not values.empty else 0.0
 
 
 pax_df = _read_items()
@@ -96,18 +115,18 @@ class PAXDatabase:
             article_no = article_no.replace(".", "")
 
         if article_no in pax_df['Code'].values:
-            price_1 = pax_df.loc[pax_df['Code'] == article_no, 'Price'].values[0]
-            price_2 = pax_df.loc[pax_df['Code'] == article_no, 'Price2'].values[0]
-            return price_1, price_2
+            time = pax_df.loc[pax_df['Code'] == article_no, 'Time'].values[0]
+            price = pax_df.loc[pax_df['Code'] == article_no, 'Price'].values[0]
+            return time, price
         else:
 
             # Try finding article no in mapped_pairs DataFrame
             if article_no in mapped_pairs['id'].values:
                 replaced_by_id = mapped_pairs.loc[mapped_pairs['id'] == article_no, 'replacedBy'].values[0]
                 if replaced_by_id in pax_df['Code'].values:
-                    price_1 = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Price'].values[0]
-                    price_2 = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Price2'].values[0]
-                    return price_1, price_2
+                    time = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Time'].values[0]
+                    price = pax_df.loc[pax_df['Code'] == replaced_by_id, 'Price'].values[0]
+                    return time, price
 
             # If the article number is still not found
             PAXDatabase.add_article_no_to_not_found(article_no)
@@ -134,7 +153,7 @@ class PAXDatabase:
                 file.write(separator + article_no + '\n')
 
     @staticmethod
-    def add_new_item(category, description, code, price):
+    def add_new_item(category, description, code, time, price=None):
 
         """Add a new item without modifying any existing item."""
         global pax_df, category_list
@@ -150,16 +169,16 @@ class PAXDatabase:
             return f"Article {code} already exists. No item was added."
 
         item_values = {}
-        for column, value in (("Category", category), ("Description", description), ("Price", price)):
+        for column, value in (
+            ("Category", category),
+            ("Description", description),
+            ("Time", time),
+            ("Price", price),
+        ):
             if pd.isna(value) or (isinstance(value, str) and not value.strip()):
                 continue
-            if column == "Price":
-                try:
-                    value = float(value)
-                except (TypeError, ValueError) as error:
-                    raise ValueError("Price must be a valid number.") from error
-                if not math.isfinite(value) or value < 0:
-                    raise ValueError("Price must be a finite, non-negative number.")
+            if column in ("Time", "Price"):
+                value = _validate_number(column, value)
             item_values[column] = value
 
         updated_df = original_df.copy()
@@ -200,34 +219,49 @@ class PAXDatabase:
         return "Success"
 
     @staticmethod
+    def get_category_time(category):
+        return _category_value(category, "Time")
+
+    @staticmethod
     def get_category_price(category):
-        """Read the first available price for a category from the current CSV."""
-        items = _read_items()
-        prices = items.loc[items["Category"] == category, "Price"].dropna()
-        return float(prices.iloc[0]) if not prices.empty else 0.0
+        return _category_value(category, "Price")
+
+    @staticmethod
+    def update_time(category, time):
+        if time is None:
+            raise ValueError("Time must be a valid number.")
+        return PAXDatabase.update_category(category, time=time)
 
     @staticmethod
     def update_price(category, price):
-        """Set the price of every item in a category using the latest CSV."""
+        if price is None:
+            raise ValueError("Price must be a valid number.")
+        return PAXDatabase.update_category(category, price=price)
+
+    @staticmethod
+    def update_category(category, time=None, price=None):
+        """Update supplied values for all matching articles in a single CSV write."""
         global pax_df, category_list
 
         if pd.isna(category) or not str(category).strip():
             return "Category is required."
-        try:
-            price = float(price)
-        except (TypeError, ValueError) as error:
-            raise ValueError("Price must be a valid number.") from error
-        if not math.isfinite(price) or price < 0:
-            raise ValueError("Price must be a finite, non-negative number.")
+        changes = {
+            column: _validate_number(column, value)
+            for column, value in (("Time", time), ("Price", price))
+            if value is not None
+        }
+        if not changes:
+            return "Enter a new time or price."
 
         original_df = _read_items()
-        updated_df = original_df.copy()
-        matching_items = updated_df["Category"].eq(category).fillna(False)
+        matching_items = original_df["Category"].eq(category).fillna(False)
         if not matching_items.any():
-            return f"Category {category} not found. No prices were updated."
+            return f"Category {category} not found. No items were updated."
 
-        updated_df.loc[matching_items, "Price"] = price
-        _write_items(updated_df, original_df, f"Update PAX category price: {category}")
+        updated_df = original_df.copy()
+        for column, value in changes.items():
+            updated_df.loc[matching_items, column] = value
+        _write_items(updated_df, original_df, f"Update PAX category {category}: {', '.join(changes)}")
         pax_df = updated_df
         category_list = pax_df["Category"].dropna().unique().tolist()
         return "Success"
