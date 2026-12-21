@@ -20,6 +20,10 @@ INSTALLER_W_R = 32
 MASTER_TO_INSTALLER = 1.1
 INSTALLER_TO_MAX = 1.2
 
+MIN_THRESHOLD = 0.65
+MAX_THRESHOLD = 0.75
+MIN_SERVICE_FEE = 60
+
 st.set_page_config(
     page_title="Price Calculator",
     page_icon="docs/logo.png",
@@ -128,6 +132,30 @@ if st.button("Enter"):
             installer_wage_c = round(installer_max_hour * INSTALLER_W_C, 2)
             installer_wage_r = round(installer_max_hour * INSTALLER_W_R, 2)
             st.write(f"Installer wage c: {installer_wage_c}, Installer wage r: {installer_wage_r}")
+
+            # Final price calculation
+            min_price = price_2 * MIN_THRESHOLD
+            max_price = price_2 * MAX_THRESHOLD
+
+            if installer_wage_r >= max_price:
+                installer_wage_r = max_price
+                st.write(f"Wage is greater than 75%, it is set to 75%.")
+            elif installer_wage_r > min_price:
+                st.write(f"Wage is in between 65% and 75%.")
+                new_wage = installer_wage_r + MIN_SERVICE_FEE
+                if new_wage >= max_price:
+                    installer_wage_r = max_price
+                else:
+                    installer_wage_r = new_wage
+            elif installer_wage_r <= min_price:
+                st.write(f"Wage is smaller than 65%.")
+                new_wage = installer_wage_r * 2
+                if new_wage >= min_price:
+                    installer_wage_r = min_price
+                else:
+                    installer_wage_r = new_wage
+
+            st.write(f"Updated installer wage r: {installer_wage_r}")
 
 
         except RuntimeError as e:
